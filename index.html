@@ -60,7 +60,7 @@
 <header class="top">
   <h1>Relatório de Atividades</h1>
   <p><strong>Colaborador:</strong> Mayk Morikawa · Desenvolvedor Full-Stack</p>
-  <p><strong>Período:</strong> junho a dezembro de 2026 · <strong>Emitido em:</strong> 14/12/2026</p>
+  <p><strong>Período:</strong> junho a dezembro de 2026 · <strong>Emitido em:</strong> 15/12/2026</p>
 </header>
 
 <section>
@@ -73,7 +73,7 @@
     uso dessas ferramentas e mantenho atualizadas as imagens das obras no site da Leal Moreira.
   </p>
   <div class="kpis">
-    <div class="kpi"><b>32</b><span>projetos e sites trabalhados</span></div>
+    <div class="kpi"><b>34</b><span>projetos e sites trabalhados</span></div>
     <div class="kpi"><b>368</b><span>commits (atualizações versionadas) no período</span></div>
     <div class="kpi"><b>13</b><span>landing pages e sites institucionais</span></div>
     <div class="kpi"><b>2</b><span>novos módulos de portal (Casa LiV e painel)</span></div>
@@ -427,6 +427,28 @@
   </div>
 
   <div class="card">
+    <h3>Clima — orçamentos de refrigeração</h3>
+    <div class="meta">Novo projeto · atualização em dezembro/2026</div>
+    <ul>
+      <li>Sistema web para montar orçamentos e propostas de serviços de refrigeração e climatização: dados da empresa e do cliente, catálogo de materiais e serviços (a partir de uma planilha Excel), desconto, deslocamento, status da proposta, prévia, impressão em PDF e envio por WhatsApp.</li>
+      <li>Os orçamentos passaram a ser salvos em um banco de dados no servidor (PHP + SQLite) e ficam disponíveis no computador e no celular, com transferência automática dos orçamentos antigos que ficavam só no navegador e backup para exportar e importar.</li>
+      <li>Correções no salvamento: mensagens de erro mais claras (falha de conexão, API ausente ou resposta inválida do servidor), funcionamento em hospedagens sem a extensão mbstring e teste automatizado do armazenamento.</li>
+    </ul>
+    <div class="tags"><span>HTML/CSS/JS</span><span>PHP</span><span>SQLite</span></div>
+  </div>
+
+  <div class="card">
+    <h3>Painel da sala — mesa de apresentação de empreendimentos</h3>
+    <div class="meta">Novo projeto · atualização em dezembro/2026</div>
+    <ul>
+      <li>Painel administrativo da mesa/projeção interativa da sala de vendas: cadastro e edição de empreendimentos, galerias de imagens, vídeos e imagens de localização, com opção de visualizar as páginas de apresentação originais.</li>
+      <li>Login com perfis (administrador e usuário) e gestão de contas — criação, ativação/desativação, redefinição de senha e troca da própria senha —, com senhas em hash, sessão que expira e acesso restrito ao computador local.</li>
+      <li>Ordenação dos empreendimentos por arrastar, ajuste da fonte e da largura do texto abaixo da logo na mesa e evolução do banco por migrations, além de testes automatizados de navegador para a mesa e para o login.</li>
+    </ul>
+    <div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+  </div>
+
+  <div class="card">
     <ul>
       <li><strong>EasyAccess:</strong> painel web para o terminal de reconhecimento facial iDFace, com cadastro de usuários, foto facial por upload ou webcam e grupos de acesso.</li>
       <li><strong>Forms 2.0:</strong> formulário com verificação de telefone por código via SMS/WhatsApp (Twilio) e dashboard de respostas.</li>
@@ -461,7 +483,7 @@
         <tr><td>Setembro/2026</td><td class="num">80</td><td>Leal Moreira e projetos desenvolvidos em outra máquina</td></tr>
         <tr><td>Outubro/2026 (até dia 30)</td><td class="num">50</td><td>DevStep, Portal LiV, CodeQuest, Quiz Lingo, GeoTrabalho Belém, Leal Moreira, painel EAD Ciência e Robótica, EnemPara e landing pages WIN</td></tr>
         <tr><td>Novembro/2026 (até dia 30)</td><td class="num">97</td><td>DevStep, Portal LiV, Casa LiV, EnemPará, NEX IASYSTEM, landing pages WIN, WIN Forms, site WIN Conecta, WIN Leadership Experience, Capacita 2026, Largo da 16, painel EAD Ciência e Robótica e Leal Moreira</td></tr>
-        <tr><td>Dezembro/2026 (até dia 14)</td><td class="num">33</td><td>Largo da 16, Capacita 2026, DevStep, Painel EAD Ciência e Robótica e landing pages e sistemas WIN</td></tr>
+        <tr><td>Dezembro/2026 (até dia 15)</td><td class="num">33</td><td>Largo da 16, Capacita 2026, DevStep, Painel EAD Ciência e Robótica e landing pages e sistemas WIN</td></tr>
         <tr><th>Total</th><th class="num">368</th><th></th></tr>
       </tbody>
     </table>
@@ -469,8 +491,8 @@
   <p style="color:var(--muted);font-size:13px">
     Os números consideram os projetos versionados em Git (Portal LiV, Leal Moreira, painel EAD Ciência e Robótica, CodeQuest, DevStep, EnemPara, NEX IASYSTEM, WIN Forms, Capacita 2026, Largo da 16, as landing pages WIN, o site WIN Conecta e o WIN Leadership Experience) e, em agosto e setembro,
     também os commits feitos em outra máquina de trabalho. Os demais sistemas
-    (como Quiz Lingo, GeoTrabalho Belém, o portal privado de projetos e o sistema de atestados médicos) não usam Git e não entram na
-    contagem, embora tenham sido trabalhados em junho, setembro, outubro e novembro.
+    (como Quiz Lingo, GeoTrabalho Belém, o portal privado de projetos, o sistema de atestados médicos, o sistema de orçamentos Clima e o painel da sala de vendas) não usam Git e não entram na
+    contagem, embora tenham sido trabalhados em junho, setembro, outubro, novembro e dezembro.
   </p>
 </section>
 
